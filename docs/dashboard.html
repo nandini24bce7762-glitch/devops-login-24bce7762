@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureLogin | Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/dashboard.js" defer></script>
+</head>
+<body class="dashboard-body">
+  <header class="topbar">
+    <a class="top-brand" href="/dashboard.html"><span class="brand-mark small">S</span> SecureLogin</a>
+    <button id="logoutButton" class="secondary-button">Log out</button>
+  </header>
+  <main class="dashboard">
+    <p class="eyebrow">YOUR DASHBOARD</p>
+    <h1>Welcome, <span id="userName">...</span> 👋</h1>
+    <p class="subtext">You have successfully authenticated.</p>
+    <section class="dashboard-card">
+      <h2>Account details</h2>
+      <p><strong>Name</strong><span id="profileName">Loading...</span></p>
+      <p><strong>Email</strong><span id="profileEmail">Loading...</span></p>
+      <p><strong>Authentication</strong><span class="status">Verified session</span></p>
+    </section>
+  </main>
+</body>
+</html>

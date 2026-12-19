@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#172033;background:#f3f5fa;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh}
+.auth-shell{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:#fff}
+.brand-panel{padding:clamp(36px,7vw,100px);background:linear-gradient(145deg,#142b4a,#244c75);color:white;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.brand-panel:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff20;border-radius:50%;right:-180px;bottom:-190px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
+.brand-mark{width:48px;height:48px;border-radius:14px;background:#fff;color:#20456c;display:grid;place-items:center;font:800 24px Manrope;margin-bottom:34px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;color:#6b8db3;margin:0 0 14px}
+.brand-panel .eyebrow{color:#a9c5e2}
+.brand-panel h1{font:800 clamp(38px,5vw,64px)/1.08 Manrope;margin:0 0 22px;letter-spacing:-2px}
+.muted-light{color:#c2d1e1;line-height:1.8;max-width:390px}
+.tech-note{margin-top:55px;color:#a9c5e2;font-size:12px;letter-spacing:.5px}
+.form-panel{display:grid;place-items:center;padding:40px 24px}
+.form-wrap{width:min(100%,390px)}
+h2{font:700 27px Manrope;letter-spacing:-.8px;margin:0 0 8px}
+.subtext{color:#7b8495;margin:0 0 30px;font-size:14px}
+form{display:flex;flex-direction:column}
+label{font-size:13px;font-weight:600;margin:0 0 8px}
+input{height:48px;border:1px solid #dce1e9;border-radius:9px;padding:0 14px;font:14px 'DM Sans';margin-bottom:20px;outline:none;transition:.2s}
+input:focus{border-color:#477bad;box-shadow:0 0 0 3px #477bad18}
+button{height:49px;border:0;border-radius:9px;background:#214b73;color:white;font:600 14px 'DM Sans';cursor:pointer;transition:.2s}
+button:hover{background:#173a5e}
+button:disabled{opacity:.6;cursor:wait}
+.switch-link{font-size:13px;color:#7b8495;text-align:center;margin-top:25px}
+a{color:#245b8c;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+.message{min-height:18px;font-size:13px;margin:12px 0 0;color:#b42318}
+.message.success{color:#16804a}
+.dashboard-body{background:#f4f6fa}
+.topbar{height:72px;background:white;border-bottom:1px solid #e8ebf0;padding:0 clamp(20px,7vw,100px);display:flex;align-items:center;justify-content:space-between}
+.top-brand{display:flex;align-items:center;gap:10px;color:#172033;font:700 16px Manrope}
+.brand-mark.small{width:32px;height:32px;font-size:16px;margin:0;border-radius:9px;background:#214b73;color:#fff}
+.secondary-button{height:38px;padding:0 17px;background:#fff;color:#294e73;border:1px solid #d7e0e9}
+.secondary-button:hover{background:#f1f5f9}
+.dashboard{max-width:850px;margin:75px auto;padding:0 24px}
+.dashboard h1{font:800 clamp(30px,5vw,42px) Manrope;letter-spacing:-1.5px;margin:0 0 10px}
+.dashboard-card{margin-top:35px;background:#fff;border:1px solid #e8ebf0;border-radius:15px;padding:26px;box-shadow:0 10px 35px #1c35500a}
+.dashboard-card h2{font-size:18px;margin-bottom:20px}
+.dashboard-card p{display:flex;justify-content:space-between;gap:15px;border-top:1px solid #edf0f4;padding:15px 0;margin:0;font-size:14px}
+.dashboard-card p strong{color:#6c7585}
+.status{color:#16804a;font-weight:600}
+@media(max-width:760px){.auth-shell{grid-template-columns:1fr}.brand-panel{padding:35px 28px}.brand-panel h1{font-size:42px}.brand-panel .muted-light{margin-bottom:0}.tech-note{margin-top:25px}.form-panel{padding:55px 25px}.dashboard{margin-top:45px}}
