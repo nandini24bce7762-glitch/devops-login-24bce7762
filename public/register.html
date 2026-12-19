@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureLogin | Create account</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/register.js" defer></script>
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="brand-panel">
+      <div class="brand-mark">S</div>
+      <p class="eyebrow">SECURELOGIN</p>
+      <h1>Start with<br>a secure step.</h1>
+      <p class="muted-light">Create an account. Your password is stored as a secure hash, never as plain text.</p>
+      <div class="tech-note">Built for a DevOps learning project</div>
+    </section>
+    <section class="form-panel">
+      <div class="form-wrap">
+        <p class="eyebrow">GET STARTED</p>
+        <h2>Create your account</h2>
+        <p class="subtext">It takes less than a minute.</p>
+        <form id="registerForm">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" minlength="2" maxlength="80" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" maxlength="72" required>
+          <button type="submit" id="registerButton">Create account</button>
+          <p id="message" class="message" role="status"></p>
+        </form>
+        <p class="switch-link">Already registered? <a href="/">Sign in</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
