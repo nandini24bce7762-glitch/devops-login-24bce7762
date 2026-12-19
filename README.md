@@ -93,3 +93,4 @@ This starter pipeline builds the image but does not publish or deploy it. A depl
 
 ## Resetting the database
 `database/schema.sql` is automatically applied only when the MySQL data volume is first initialized. To reinitialize a local demo database, run `docker compose down -v` and then `docker compose up --build`. This deletes all stored users.
+Pages: login, dashboard, profile, about.
